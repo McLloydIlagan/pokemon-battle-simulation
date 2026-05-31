@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pokémon Battle Simulation 🎮
 
 A Python-based turn-based battle simulator inspired by the Pokémon game series. Features damage calculation, type effectiveness, and a simple battle loop.
@@ -36,3 +37,6 @@ pokemon-battle-simulation/
 
 **Mc Lloyd Silverio Ilagan**  
 [GitHub](https://github.com/McLloydIlagan) | [Portfolio](https://mclloydilagan.github.io/mclloyd-ilagan-portfolio/)
+=======
+# pokemon-battle-simulation
+>>>>>>> 45547f10e66b75304aff03678b501018f0a63a14
